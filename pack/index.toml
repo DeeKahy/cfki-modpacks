@@ -80,7 +80,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
+hash = "2a0db5dbf177ee1c45b3b7e9a2041770f6abdf96c3c9b40397f235830174788d"
 metafile = true
 
 [[files]]
@@ -95,7 +95,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "ee002e5d6ad62150afe62bf8a6f254f56630e2ae9d414131f89cf2676664a493"
+hash = "3a6745ae421c81186b4101bd372e01e677e3a0d4074aca283d58e43f34c7aba9"
 metafile = true
 
 [[files]]
