@@ -1,13 +1,13 @@
 name = "Servux"
-filename = "servux-fabric-26.1.2-0.10.7.jar"
+filename = "servux-fabric-26.1.2-0.10.8.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/zQhsx8KF/versions/xtqzPJ2k/servux-fabric-26.1.2-0.10.7.jar"
+url = "https://cdn.modrinth.com/data/zQhsx8KF/versions/r7Cu7ZEd/servux-fabric-26.1.2-0.10.8.jar"
 hash-format = "sha512"
-hash = "66daab7e683bc6a3cb518aa141ca012bd3f7e21a6b1d5ba29b6709ffa3e647a7f8ea753582f66daabc492cfc33ac2426771176df75901f35f0c7b611bedeb99d"
+hash = "1a943a2395d701e1cb5a5be4d56fd43ca394add14801d510f9424107cd9984b8ccb5fe99dbd5d5e8838d2be9a46978b784678c9fcd9f8b92867762f8716cd70a"
 
 [update]
 [update.modrinth]
 mod-id = "zQhsx8KF"
-version = "xtqzPJ2k"
+version = "r7Cu7ZEd"

@@ -25,12 +25,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "46c13077e518b312d993a6853c3cd046b724cfc48664481ec0b651ed308aa292"
+hash = "c82848bc9bfe83e013fafa980a7e8c187c2c9547327500ed7d7e1daa0691f8fe"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -60,7 +60,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "cd41dd035ddf0ee9407e6ca86e9482e19a41a5fa75bf91b87d39cb8e9a430cfa"
+hash = "1943791f367f3c5bd4355bffd391b08aa073420880b10dc1268264ccb53016ce"
 metafile = true
 
 [[files]]
@@ -70,17 +70,17 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "ec8c87c80cd326d2aba4ce2fd4870d497c4f5934c15ed1ff562c4e3ce90e55ef"
+hash = "a7d9a14efd6800c25ea8162c1db0eb17b84dd8c6770a5245f47055ff76401669"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "d0c854ea209f718b056653f743df9b895882a658cc855c0d7b512dd4c8ea4f49"
+hash = "de21682c111675dc8415133664412a2120ba203c5e4a4e61d860b5a532b46dc0"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
+hash = "2a0db5dbf177ee1c45b3b7e9a2041770f6abdf96c3c9b40397f235830174788d"
 metafile = true
 
 [[files]]
@@ -90,12 +90,12 @@ metafile = true
 
 [[files]]
 file = "mods/servux.pw.toml"
-hash = "5941da70b6e4512486d8b86ca5f9228d1a01a20963252ff2b27666ba495e0e41"
+hash = "4fd4cbbd28650af8b2b411b2a862b84ba934adc7ef5ba3a22bbcee1194a46cd4"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "ee002e5d6ad62150afe62bf8a6f254f56630e2ae9d414131f89cf2676664a493"
+hash = "3a6745ae421c81186b4101bd372e01e677e3a0d4074aca283d58e43f34c7aba9"
 metafile = true
 
 [[files]]
@@ -105,7 +105,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "7ff42ec0ba00de73b3fe8599d660bca19edb3961434eda0b1e97dd1c5f914e24"
+hash = "8d2c8e213eef35caa12b5e8b08d78cb78475e019d7291c52179b89b4fa97d673"
 metafile = true
 
 [[files]]
