@@ -17,103 +17,23 @@ file = "config/tweakeroo.json"
 hash = "8ebf1424dbc868d74eb5de418b21bce3d0a5b1ab77b855a57a6477ff0da0f43c"
 
 [[files]]
-file = "mods/anti-xray.pw.toml"
-hash = "94051e9e2d5e0b9d8ac78380f6170bfdfa6b254ecb855396e1acad8811da5105"
-metafile = true
-
-[[files]]
-file = "mods/carpet.pw.toml"
-hash = "174625cfd3f201e2864edd08a0e195683ae12bc094d8448c44186717d5ead638"
-metafile = true
-
-[[files]]
-file = "mods/chunky.pw.toml"
-hash = "b6e76b7a0d0355c542e5a6fca02e4ef452f6d9c0610da3b02f8554177e3bec31"
-metafile = true
-
-[[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "d948a78cef40210d5f1c0cf1737e0044fef316afc6f983f4079f063451e8b2db"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
-metafile = true
-
-[[files]]
-file = "mods/floodgate.pw.toml"
-hash = "0673db3ecd0d63d465295bde93d1b5c938ea563cf1942daf4908802874b21b58"
-metafile = true
-
-[[files]]
-file = "mods/geyser.pw.toml"
-hash = "86d106472af0b4ea77cb80ef52bf3484d052745fe7f2d2b0b746f12ad8c6eb16"
-metafile = true
-
-[[files]]
-file = "mods/iris.pw.toml"
-hash = "3af2426b8d83a5fcda1ff6de2035d53bcff532653c196f2ea6d7647995e45131"
-metafile = true
-
-[[files]]
-file = "mods/item-scroller.pw.toml"
-hash = "40425a95ea82acd64b9173d2ff9f9833d5bc5e2cf796dcae0091ddcf0575fd20"
-metafile = true
-
-[[files]]
-file = "mods/ledger.pw.toml"
-hash = "264b4030e5717d50ebd215bffeb2e5fa138dc255ed57cbd47f99fd0a69595af3"
-metafile = true
-
-[[files]]
-file = "mods/litematica.pw.toml"
-hash = "5f52a5a69d6ea21c65a9df879fb9b334ed2aaf3ddb50bf13c9e2a57cc079a50d"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "b44f3ab71e52f1aaae97cf8644f2316042de8b7777d6b6794567c8c7d220bd2b"
-metafile = true
-
-[[files]]
-file = "mods/malilib.pw.toml"
-hash = "aa19aaf146fb03f895583147e1906b950c9acc2c31a16110d3764401a65a79e1"
-metafile = true
-
-[[files]]
-file = "mods/minihud.pw.toml"
-hash = "3cc0adb13783202ba6b53fdfc3a0dfed4b9d0e95c9c186a4796b3530c2d83c13"
-metafile = true
-
-[[files]]
-file = "mods/modmenu.pw.toml"
-hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
-metafile = true
-
-[[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
-metafile = true
-
-[[files]]
-file = "mods/servux.pw.toml"
-hash = "01a8553390795e7b20629a9ea8fade9d01a8738efa852f00d9c5f4ba7ebe7a74"
+hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "d1818a0dd36e725449fbc8ec9e48b4a276d6c3a6e5761ec9646f53cae3504c62"
-metafile = true
-
-[[files]]
-file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
-metafile = true
-
-[[files]]
-file = "mods/tweakeroo.pw.toml"
-hash = "c981452e48f756282f7f21dc5794aedbd8c6649fcad471126711a6e8982d50b8"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
 metafile = true
 
 [[files]]
