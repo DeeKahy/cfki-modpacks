@@ -33,12 +33,12 @@ metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "b6e76b7a0d0355c542e5a6fca02e4ef452f6d9c0610da3b02f8554177e3bec31"
+hash = "ee128c3feb71d5b44cee3d5ad6b833cb8a537d17320ad5b734cb8bfd1a503552"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "2fff689788e2214c897176418515f2aa832e4ea93dcd09d7947aa1072318db48"
+hash = "5b229e53ff4b700af0396c021d982ac8b10c10fe5869b4428039d7ec6c2b04f2"
 metafile = true
 
 [[files]]
@@ -93,7 +93,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "de2e007576747627a7e7e0ca501dad4918da90b1f817466171a61ee42b05bfa0"
+hash = "6bbdf39919a449527e7c6ed4e1a247cb59457206fc88d6057cf85e034ee91108"
 metafile = true
 
 [[files]]
@@ -108,12 +108,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "124830f187011af4a7b0cc48f3b64880535cd2af7af8489bafa0b25a2cb74ec1"
+hash = "cc85faa2129d1355af0cba5d898d275fc2f0bda2e851006e2031c234cd8a85c2"
 metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
