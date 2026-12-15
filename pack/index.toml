@@ -28,12 +28,12 @@ metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "b6e76b7a0d0355c542e5a6fca02e4ef452f6d9c0610da3b02f8554177e3bec31"
+hash = "ee128c3feb71d5b44cee3d5ad6b833cb8a537d17320ad5b734cb8bfd1a503552"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
 metafile = true
 
 [[files]]
@@ -48,7 +48,7 @@ metafile = true
 
 [[files]]
 file = "mods/geyser.pw.toml"
-hash = "afac62e02a30d487af96a6a70e85cdcbf6ebe28f2ea7af1718220f3c52c83926"
+hash = "003a6975a9a6297cd6a20e8138429b2e813e4f7259149df2b8c89aa859ab390d"
 metafile = true
 
 [[files]]
@@ -73,7 +73,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "0f4b5beb0b221fa668c1ba5543c7c2a9abc15a055462a5e0f6099bcce9231444"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
 metafile = true
 
 [[files]]
@@ -88,7 +88,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
 metafile = true
 
 [[files]]
@@ -108,7 +108,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
