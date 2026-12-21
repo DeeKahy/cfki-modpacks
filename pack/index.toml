@@ -22,6 +22,16 @@ hash = "13446a1b8e0582029a4ca63280a7bb4832045a9bdb18f8566f1225caa1b93e2c"
 metafile = true
 
 [[files]]
+file = "mods/carpet.pw.toml"
+hash = "60b12add02bb313c9d4297ec244cc75bfb2317af0745548fc6fdd0a8d88680eb"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "38c299727b47c73e1438c4fa9d16d425cae52823671d74023e68d5dc1d205617"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true
@@ -29,6 +39,11 @@ metafile = true
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/floodgate.pw.toml"
+hash = "331cb688b7ec9329c08adbd03394007b2a1f2663cf94833e76d14c55a0c8642b"
 metafile = true
 
 [[files]]
@@ -48,7 +63,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "aeab4efc7c0e9109846d7ecb3371ad0865ba8a4e37e1ecbbcc3db57b95353db9"
+hash = "8d72aa2be5b9ea10d244b5fee0f1ef6c5df5aaa56c67b2b323bc485e123c18a8"
 metafile = true
 
 [[files]]
@@ -68,7 +83,12 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
 metafile = true
 
 [[files]]
