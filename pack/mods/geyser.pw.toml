@@ -1,0 +1,13 @@
+name = "Geyser"
+filename = "Geyser-Fabric-2.13.0-b1358.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wKkoqHrH/versions/M4kyuLNF/Geyser-Fabric-2.13.0-b1358.jar"
+hash-format = "sha512"
+hash = "cf641717c6103a1c49428b87de3a9e972ff2ac44f2dd4171e84695adfdca7a8ffff4c4136f89c7f29a7a56878886c5b9db45cbf68c03e07fe72921ca4886bcac"
+
+[update]
+[update.modrinth]
+mod-id = "wKkoqHrH"
+version = "M4kyuLNF"
