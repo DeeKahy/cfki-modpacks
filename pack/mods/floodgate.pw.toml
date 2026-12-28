@@ -1,0 +1,13 @@
+name = "Floodgate"
+filename = "Floodgate-Fabric-2.2.8-b70.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bWrNNfkb/versions/3p5qI8tY/Floodgate-Fabric-2.2.8-b70.jar"
+hash-format = "sha512"
+hash = "9c39bfb79bbdd2921a28d078a4905218ea05f021b6dc3c0e53017762351080c54dd63821b88c891a44d2254f1297a2d741b06bb4f3680e846799e2258dd0dde9"
+
+[update]
+[update.modrinth]
+mod-id = "bWrNNfkb"
+version = "3p5qI8tY"

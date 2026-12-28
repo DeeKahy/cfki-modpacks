@@ -1,0 +1,13 @@
+name = "AntiXray"
+filename = "antixray-fabric-1.4.17+26.4-rc-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sml2FMaA/versions/BWAMHF9n/antixray-fabric-1.4.17%2B26.4-rc-1.jar"
+hash-format = "sha512"
+hash = "cf7c536d16ab36ace97f89dc79d57e5131f4c328fb5cb3c489fd37e32f741434b9fd78db8db40f7941f5cdd0f78df929b5e43a5bcefcd742f92f838da297e948"
+
+[update]
+[update.modrinth]
+mod-id = "sml2FMaA"
+version = "BWAMHF9n"
