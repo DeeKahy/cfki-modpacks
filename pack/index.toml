@@ -50,7 +50,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-scroller.pw.toml"
-hash = "b7c3501741e1470e0955419d4b629042e67cbb09e8cda5f08fe403e5b1c69b5a"
+hash = "5f232863b54bb12967a909758ac4480feca2da04b853ae55b960e181bcfdfe53"
 metafile = true
 
 [[files]]
@@ -60,7 +60,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "26fd9eaec026e051ad4f53e0907b923617e718aeef50a120ace91b0566d8c4eb"
+hash = "6dd693fd329d721acfea5a31e80b99b3576a3901c26ed4e8ae7a8f70388fbd49"
 metafile = true
 
 [[files]]
@@ -70,17 +70,17 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "dd781ae48bc61789adff38b1ccc2764b1f6f7207f63e2685480ea22c8555631a"
+hash = "db968c1f783f1c2967e9ed718db0d17b4b365b65cda270f21c15aa89c4d22c31"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "1195e0c6b17092ebbbc92be2f0f3cdf3f04a9ffd75eca582bdf551324b9a267d"
+hash = "a272bca380b8b7c020c24a20a5f8fbdf5424fe2b57bb0f8a51feb15f459b4259"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "4fa67dd28092461b658dab8c9df8c23667ddeb942a940ca8ab032bbcb1050d6a"
+hash = "36ea33b64dfa96d2cec992c7f6f25008f5786f3ebfbfa27774c4422192f890f2"
 metafile = true
 
 [[files]]
@@ -95,7 +95,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "605d4ac82209c93741fae80b5bc07cae82be0c348187aeb30cbba4809eb88268"
+hash = "e3e3f0682b5f1fcd32fc8dea2b6f7da7aca9dfcee5855bd76afd017051b247a3"
 metafile = true
 
 [[files]]
@@ -105,7 +105,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "9f10a1c619745184318d35e35ea9c404322a44a86cbcd2db06d6bfdb73d660fa"
+hash = "92a1ee84b5b0f66eb10d9095787207d404f73804102e1d244209413d7b054a55"
 metafile = true
 
 [[files]]

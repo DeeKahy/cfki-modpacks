@@ -1,13 +1,13 @@
 name = "Item Scroller"
-filename = "itemscroller-fabric-1.21.11-0.30.8.jar"
+filename = "itemscroller-fabric-1.21.11-0.30.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/JygyCSA4/versions/dCHMUnrw/itemscroller-fabric-1.21.11-0.30.8.jar"
+url = "https://cdn.modrinth.com/data/JygyCSA4/versions/UwfjnCZu/itemscroller-fabric-1.21.11-0.30.9.jar"
 hash-format = "sha512"
-hash = "cafbdb4b0c3bcd5da0fb0934dec8a0c28cf57a27bc68d6dd5a5e5bcfe08a0a6b8001df86b21a1f906cd3903d5b7c18d952151f9283a2b43f06979a24a124a6b0"
+hash = "90207d66312e124d592329b1e86d23356c66fdbb75386b883d5952bdaf6a42c319ccb854c525754fbf2a45894994b64e29a8c763b50cf250fe898b7eec61f7c8"
 
 [update]
 [update.modrinth]
 mod-id = "JygyCSA4"
-version = "dCHMUnrw"
+version = "UwfjnCZu"
