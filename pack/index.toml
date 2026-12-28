@@ -20,12 +20,12 @@ metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "b6e76b7a0d0355c542e5a6fca02e4ef452f6d9c0610da3b02f8554177e3bec31"
+hash = "ee128c3feb71d5b44cee3d5ad6b833cb8a537d17320ad5b734cb8bfd1a503552"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "c82848bc9bfe83e013fafa980a7e8c187c2c9547327500ed7d7e1daa0691f8fe"
+hash = "51cde927440dec33cf1606b1bf6280b528b6e3232d3a2d85496015cf6d44b076"
 metafile = true
 
 [[files]]
@@ -50,7 +50,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-scroller.pw.toml"
-hash = "1857d5516c88a01e61678b4010c161876a15159187edffe7cff54397a0626243"
+hash = "b40758a35a8e4e73504d7a949418c74a795c912dc816c5d269412a69d5bbc2de"
 metafile = true
 
 [[files]]
@@ -60,7 +60,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "1943791f367f3c5bd4355bffd391b08aa073420880b10dc1268264ccb53016ce"
+hash = "e03ed05a3c736127ac6c01f8acd073b3a739afc9f1d426303bb9688a7ab08f9b"
 metafile = true
 
 [[files]]
@@ -70,17 +70,17 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "a7d9a14efd6800c25ea8162c1db0eb17b84dd8c6770a5245f47055ff76401669"
+hash = "271cdcc8b6d7c41b40ef28502558e5f1d9aa1c7dcec3c039197b7223fbbc36d4"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "de21682c111675dc8415133664412a2120ba203c5e4a4e61d860b5a532b46dc0"
+hash = "21eba4bcb85b97a0a4231e1f9421944afcbdc5f7a4c1e4e369228adcdcb4d4fb"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "2a0db5dbf177ee1c45b3b7e9a2041770f6abdf96c3c9b40397f235830174788d"
+hash = "c0c309e2a5c0c1db7d15f85dbe60cea7e850838be9c92b49239ae67461035760"
 metafile = true
 
 [[files]]
@@ -95,17 +95,17 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "3a6745ae421c81186b4101bd372e01e677e3a0d4074aca283d58e43f34c7aba9"
+hash = "35b33957d8ed0a156183f36e6dd36c3e69920221a91c8423d5cc4dbd1aaab898"
 metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "8d2c8e213eef35caa12b5e8b08d78cb78475e019d7291c52179b89b4fa97d673"
+hash = "6cc7c5263717955ca0175123be39473bbc4e17860dc762ea03e51a245d219e7d"
 metafile = true
 
 [[files]]
